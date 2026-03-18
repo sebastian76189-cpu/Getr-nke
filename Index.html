@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Prof-Getränke Tippspiel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Prof-Getränke Tippspiel</h1>
+
+    <div id="login">
+        <input type="text" id="playerName" placeholder="Dein Name">
+        <button onclick="login()">Start</button>
+    </div>
+
+    <div id="game" style="display:none;">
+        <h2 id="welcome"></h2>
+        
+        <div id="tipForm">
+            <label for="drinkTip">Tippe das Getränk für diese Stunde:</label>
+            <input type="text" id="drinkTip" placeholder="z.B. Cola">
+            <button onclick="submitTip()">Abgeben</button>
+        </div>
+
+        <div id="adminSection" style="display:none;">
+            <h3>Admin: Richtige Antwort eintragen</h3>
+            <input type="text" id="correctAnswer" placeholder="z.B. Cola">
+            <button onclick="submitAnswer()">Antwort speichern</button>
+        </div>
+
+        <h3>Rangliste</h3>
+        <table id="leaderboard">
+            <tr><th>Name</th><th>Punkte</th></tr>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
